@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="ro" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Hunter x Hunter — Lumea Gon</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700;900&family=Raleway:wght@300;400;600;700&family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" type="image/jpg" href="images/icon.jpg">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="nav-logo">
+      <span class="logo-hx">Hx</span><span class="logo-h">H</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#acasa">Acasă</a></li>
+      <li><a href="#despre">Despre</a></li>
+      <li><a href="#personaje">Personaje</a></li>
+      <li><a href="#nen">Nen</a></li>
+      <li><a href="#arce">Arce</a></li>
+    </ul>
+    <div class="theme-switcher-wrap">
+      <span class="theme-label" id="theme-label">🌙 Întunecat</span>
+      <label class="switch">
+        <input type="checkbox" id="themeToggle" />
+        <span class="slider"></span>
+      </label>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="acasa">
+    <div class="hero-bg-overlay"></div>
+    <div class="hero-particles" id="particles"></div>
+    <div class="hero-content">
+      <p class="hero-tagline">Lumea Hunter-ilor te așteaptă</p>
+      <h1 class="hero-title">
+        <span class="ht">HUNTER</span>
+        <span class="hero-x">×</span>
+        <span class="ht">HUNTER</span>
+      </h1>
+      <p class="hero-desc">
+        O aventură epică despre prietenie, putere și misterele lumii.
+        Urmărește-l pe Gon Freecss în căutarea tatălui său, Hunter-ul legendar.
+      </p>
+      <a href="#personaje" class="btn-primary">Descoperă Personajele</a>
+    </div>
+    <div class="hero-scroll">↓ Derulează</div>
+  </section>
+
+  <!-- DESPRE -->
+  <section class="despre" id="despre">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Povestea</span>
+        <h2>Despre Hunter × Hunter</h2>
+      </div>
+      <div class="despre-grid">
+        <div class="despre-text">
+          <p>
+            <strong>Hunter × Hunter</strong> este un manga creat de <em>Yoshihiro Togashi</em>, publicat
+            în Weekly Shōnen Jump din 1998. Adaptarea anime (2011) a fost produsă de studioul Madhouse
+            și conține 148 de episoade.
+          </p>
+          <p>
+            Povestea îl urmărește pe <strong>Gon Freecss</strong>, un băiat de 12 ani care visează
+            să devină Hunter — o elită profesionistă cu acces la locuri secrete, comori ascunse
+            și misiuni periculoase — pentru a-și găsi tatăl dispărut, <strong>Ging Freecss</strong>.
+          </p>
+          <p>
+            Seria este celebrată pentru profunzimea narativă, sistemul de luptă complex (Nen)
+            și personajele cu motivații morale ambigue.
+          </p>
+        </div>
+        <div class="despre-stats">
+          <div class="stat-card">
+            <span class="stat-num">148</span>
+            <span class="stat-label">Episoade</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-num">1998</span>
+            <span class="stat-label">Lansare manga</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-num">2011</span>
+            <span class="stat-label">Anime remake</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-num">9.0</span>
+            <span class="stat-label">Scor MAL ⭐</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PERSONAJE -->
+  <section class="personaje" id="personaje">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Galerie</span>
+        <h2>Personaje Principale</h2>
+      </div>
+      <div class="cards-grid">
+
+        <div class="char-card" data-color="#27ae60">
+          <div class="card-glow"></div>
+          <div class="card-avatar gon">
+    <img src="images/gon.jpg" alt="Gon Freecss" class="char-img">
+  </div>
+          <div class="card-body">
+            <span class="card-type enhancer">Amplificator</span>
+            <h3>Gon Freecss</h3>
+            <p>Protagonistul seriei. Un băiat cu energie infinită și instincte pure de luptător. Visează să-și găsească tatăl.</p>
+            <div class="card-stats">
+              <div class="bar-wrap"><span>Putere</span><div class="bar"><div class="fill" style="width:88%"></div></div></div>
+              <div class="bar-wrap"><span>Viteză</span><div class="bar"><div class="fill" style="width:80%"></div></div></div>
+              <div class="bar-wrap"><span>Nen</span><div class="bar"><div class="fill" style="width:95%"></div></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="char-card" data-color="#3498db">
+          <div class="card-glow"></div>
+        <div class="card-avatar killua">
+  <img src="images/killua.jpg" alt="Killua Zoldyck" class="char-img">
+</div>
+          <div class="card-body">
+            <span class="card-type transmuter">Transmutator</span>
+            <h3>Killua Zoldyck</h3>
+            <p>Cel mai bun prieten al lui Gon. Provine dintr-o familie de asasini de elită. Controlează electricitatea.</p>
+            <div class="card-stats">
+              <div class="bar-wrap"><span>Putere</span><div class="bar"><div class="fill" style="width:82%"></div></div></div>
+              <div class="bar-wrap"><span>Viteză</span><div class="bar"><div class="fill" style="width:98%"></div></div></div>
+              <div class="bar-wrap"><span>Nen</span><div class="bar"><div class="fill" style="width:90%"></div></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="char-card" data-color="#e74c3c">
+         <div class="card-avatar kurapika">
+  <img src="images/kurapika.jpg" alt="Kurapika" class="char-img">
+</div>
+          <div class="card-body">
+            <span class="card-type conjurer">Conjurator</span>
+            <h3>Kurapika</h3>
+            <p>Ultimul supraviețuitor al clanului Kurta. Jurămintele sale de răzbunare îi amplifică puterea incredibil.</p>
+            <div class="card-stats">
+              <div class="bar-wrap"><span>Putere</span><div class="bar"><div class="fill" style="width:78%"></div></div></div>
+              <div class="bar-wrap"><span>Viteză</span><div class="bar"><div class="fill" style="width:75%"></div></div></div>
+              <div class="bar-wrap"><span>Nen</span><div class="bar"><div class="fill" style="width:99%"></div></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="char-card" data-color="#9b59b6">
+          <div class="card-glow"></div>
+          <div class="card-avatar leorio">
+  <img src="images/leorio.jpg" alt="Leorio Paradinight" class="char-img">
+</div>
+          <div class="card-body">
+            <span class="card-type emitter">Emițător</span>
+            <h3>Leorio Paradinight</h3>
+            <p>Aspirant doctor cu o inimă uriașă. Se alătură examenului Hunter pentru a câștiga bani pentru studii.</p>
+            <div class="card-stats">
+              <div class="bar-wrap"><span>Putere</span><div class="bar"><div class="fill" style="width:85%"></div></div></div>
+              <div class="bar-wrap"><span>Viteză</span><div class="bar"><div class="fill" style="width:65%"></div></div></div>
+              <div class="bar-wrap"><span>Nen</span><div class="bar"><div class="fill" style="width:70%"></div></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="char-card villain" data-color="#c0392b">
+          <div class="card-glow"></div>
+          <div class="card-avatar hisoka">
+  <img src="images/hisoka.jpg" alt="Hisoka Morow" class="char-img">
+</div>
+          <div class="card-body">
+            <span class="card-type transmuter">Transmutator</span>
+            <h3>Hisoka Morow</h3>
+            <p>Magician misterios și periculos. Caută adversari puternici. Puterea sa Bungee Gum îl face imprevizibil.</p>
+            <div class="card-stats">
+              <div class="bar-wrap"><span>Putere</span><div class="bar"><div class="fill" style="width:97%"></div></div></div>
+              <div class="bar-wrap"><span>Viteză</span><div class="bar"><div class="fill" style="width:95%"></div></div></div>
+              <div class="bar-wrap"><span>Nen</span><div class="bar"><div class="fill" style="width:99%"></div></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="char-card villain" data-color="#f39c12">
+          <div class="card-glow"></div>
+          <div class="card-avatar meruem">
+  <img src="images/meruem.jpg" alt="Meruem" class="char-img">
+</div>
+          <div class="card-body">
+            <span class="card-type specialist">Specialist</span>
+            <h3>Meruem</h3>
+            <p>Regele Furnicilor Himera. Considerat cea mai puternică ființă din serie. Evoluția sa morală este remarcabilă.</p>
+            <div class="card-stats">
+              <div class="bar-wrap"><span>Putere</span><div class="bar"><div class="fill" style="width:100%"></div></div></div>
+              <div class="bar-wrap"><span>Viteză</span><div class="bar"><div class="fill" style="width:100%"></div></div></div>
+              <div class="bar-wrap"><span>Nen</span><div class="bar"><div class="fill" style="width:100%"></div></div></div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- NEN -->
+  <section class="nen-section" id="nen">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Sistem de luptă</span>
+        <h2>Sistemul Nen</h2>
+      </div>
+      <p class="nen-intro">
+        <strong>Nen</strong> este o tehnică ce permite manipularea energiei vitale (Aura). Există
+        șase tipuri fundamentale, fiecare cu abilități unice.
+      </p>
+      <div class="nen-hexagon-wrap">
+        <div class="nen-grid">
+          <div class="nen-card">
+            <div class="nen-icon" style="background: linear-gradient(135deg,#e74c3c,#c0392b)">💪</div>
+            <h4>Amplificare</h4>
+            <p>Mărește puterea fizică naturală. Cel mai comun și eficient tip în luptă directă.</p>
+            <span class="nen-user">Gon</span>
+          </div>
+          <div class="nen-card">
+            <div class="nen-icon" style="background: linear-gradient(135deg,#3498db,#2980b9)">⚡</div>
+            <h4>Transmutare</h4>
+            <p>Schimbă proprietățile Aurei. Permite imitarea substanțelor ca electricitate sau gumă.</p>
+            <span class="nen-user">Killua, Hisoka</span>
+          </div>
+          <div class="nen-card">
+            <div class="nen-icon" style="background: linear-gradient(135deg,#9b59b6,#8e44ad)">🔮</div>
+            <h4>Materializare</h4>
+            <p>Creează obiecte fizice din Aură. Obiectele pot fi extrem de specializate și unice.</p>
+            <span class="nen-user">Kurapika</span>
+          </div>
+          <div class="nen-card">
+            <div class="nen-icon" style="background: linear-gradient(135deg,#e67e22,#d35400)">🌊</div>
+            <h4>Emisie</h4>
+            <p>Proiectează Aura la distanță de corp. Ideal pentru atacuri la distanță.</p>
+            <span class="nen-user">Leorio, Razor</span>
+          </div>
+          <div class="nen-card">
+            <div class="nen-icon" style="background: linear-gradient(135deg,#1abc9c,#16a085)">✋</div>
+            <h4>Manipulare</h4>
+            <p>Controlează obiecte și ființe. Necesită condiții speciale dar efectele sunt devastatoare.</p>
+            <span class="nen-user">Illumi, Shalnark</span>
+          </div>
+          <div class="nen-card">
+            <div class="nen-icon" style="background: linear-gradient(135deg,#f1c40f,#f39c12)">⭐</div>
+            <h4>Specializare</h4>
+            <p>Tipul rar, imprevizibil. Abilități care nu se încadrează în nicio altă categorie.</p>
+            <span class="nen-user">Meruem, Neferpitou</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ARCE -->
+  <section class="arce-section" id="arce">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Cronologie</span>
+        <h2>Arcele Principale</h2>
+      </div>
+      <div class="timeline">
+        <div class="tl-item left">
+          <div class="tl-content">
+            <span class="tl-ep">Ep. 1–5</span>
+            <h4>Insula Balena</h4>
+            <p>Gon pleacă de acasă pentru a participa la Examenul Hunter, urmând urmele tatălui său.</p>
+          </div>
+        </div>
+        <div class="tl-item right">
+          <div class="tl-content">
+            <span class="tl-ep">Ep. 6–36</span>
+            <h4>Examenul Hunter</h4>
+            <p>Gon cunoaște Killua, Kurapika și Leorio. Testele sunt brutale și pun la încercare limitele umane.</p>
+          </div>
+        </div>
+        <div class="tl-item left">
+          <div class="tl-content">
+            <span class="tl-ep">Ep. 37–58</span>
+            <h4>Turnul Cerului (Zaban)</h4>
+            <p>Gon și Killua intră în turnul unde luptătorii se luptă pe 200 de etaje pentru bani și faimă.</p>
+          </div>
+        </div>
+        <div class="tl-item right">
+          <div class="tl-content">
+            <span class="tl-ep">Ep. 59–85</span>
+            <h4>Greed Island</h4>
+            <p>Aventura într-un joc video magic unde cardurile devin realitate și pericolul este letal.</p>
+          </div>
+        </div>
+        <div class="tl-item left">
+          <div class="tl-content">
+            <span class="tl-ep">Ep. 86–136</span>
+            <h4>Furnicile Himera ⚠️</h4>
+            <p>Arcul cel mai întunecat și profund. Furnicile Himera amenință existența umanității. Meruem apare.</p>
+          </div>
+        </div>
+        <div class="tl-item right">
+          <div class="tl-content">
+            <span class="tl-ep">Ep. 137–148</span>
+            <h4>Alegerile 13 Președinți</h4>
+            <p>Lumea politică a Hunter-ilor se destabilizează. Killua pleacă într-o misiune personală pentru Alluka.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-logo">
+        <span class="logo-hx">Hx</span><span class="logo-h">H</span>
+      </div>
+      <p>Realizat de Bahmet Alexei</p>
+
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
